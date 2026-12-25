@@ -8,11 +8,11 @@ profile:
   align: right
   image: prof_pic_1.jpg
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>contact kainingshi@uchicago.edu</p>
+  image_portrait: false # crops the image to a 4:5 portrait (the original file is unchanged)
+  social: true # shows small social icons below the image
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+social: false # includes social icons at the bottom of the page
 
 announcements:
   enabled: false # includes a list of news items

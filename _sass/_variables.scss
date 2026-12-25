@@ -20,6 +20,9 @@ $green-color-light: #ddffdd !default;
 $green-color-bright: #11d68b !default;
 $purple-color: #b509ac !default;
 $light-purple-color: color.adjust($purple-color, $lightness: 25%);
+// Same hue as assets/img/favicon.svg (#5b8db8), adjusted for WCAG AA text contrast
+$steel-blue-color-dark: #3a6890 !default; // on white: 5.9:1
+$steel-blue-color-light: #7fa9cc !default; // on dark background: 6.9:1
 $pink-color: #f92080 !default;
 $pink-color-light: #ffdddd !default;
 $yellow-color: #efcc00 !default;
@@ -34,7 +37,7 @@ $black-color: #000000 !default;
 
 // Theme colors
 
-$code-bg-color-light: rgba($purple-color, 0.05);
+$code-bg-color-light: rgba($steel-blue-color-dark, 0.07);
 $code-bg-color-dark: #2c3237 !default;
 
 // Font awesome location

@@ -227,6 +227,37 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+// Portrait crop of the profile image
+.profile.profile-portrait {
+  img {
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: 48% 100%;
+  }
+
+  @media (min-width: 576px) {
+    width: 26%;
+
+    &.float-left {
+      margin-right: 2rem;
+    }
+
+    &.float-right {
+      margin-left: 2rem;
+    }
+  }
+
+  @media (max-width: 575.98px) {
+    float: none !important;
+    width: 60%;
+    margin: 0 auto 1rem;
+  }
+}
+
+.profile .profile-social .contact-icons {
+  font-size: 1.8rem;
+}
+
 .post-description {
   margin-bottom: 2rem;
   font-size: 0.875rem;
